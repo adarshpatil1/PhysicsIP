@@ -1,0 +1,1 @@
+A system that exchanges energy (heat and work) but not matter with its surroundings. A sealed flask is a closed system.

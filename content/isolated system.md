@@ -1,0 +1,1 @@
+A system that exchanges neither energy nor matter with its surroundings. A perfectly insulated thermos flask is an isolated system.

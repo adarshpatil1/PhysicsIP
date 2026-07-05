@@ -1,0 +1,1 @@
+Energy transferred due to a temperature difference between a system and its surroundings. It flows naturally from hot to cold objects.
